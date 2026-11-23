@@ -1,8 +1,5 @@
-# Proyecto Django — Pintor Murillo Jauhdiel Omar
+## U3P1 · Semana 5 — CRUD completo con ModelForms
+Demo: https://u3p1-pintor-murillo-jauhdiel-omar.onrender.com/servicios/
 
-Aplicaciones Web · Proyecto integrador con Django + MySQL (Aiven) + Render.
-
-## Unidad 2 — punto de partida
-- Modelo `Servicio` (titulo, descripcion, precio, categoria, propietario, creado_en, disponible).
-- Conexión a MySQL en Aiven con variables de entorno (`.env`, ver `.env.example`).
-- Panel `/admin` y listado público en `/servicios/`.
+Pantallas propias para crear, listar, editar y eliminar servicios (sin usar /admin),
+con validacion personalizada en el precio (clean_precio).
